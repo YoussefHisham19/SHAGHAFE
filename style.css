@@ -1,0 +1,68 @@
+body {
+    font-size: 15pt;
+    background:linear-gradient(to bottom,#F5F5DC, transparent );
+    background-repeat: no-repeat ;
+    background-size:100vh ;
+}
+
+nav{
+    display:flex ;
+    align-items:center ;
+    justify-content:space-between ;
+    position:sticky ;
+    top:0 ;
+    background:hsla(235, 6%, 66%, 0.19) ;
+}
+nav h1{
+    color: #D4A017;
+}
+a{
+    text-decoration:none ;
+    color: #E25822 ;
+    background: #FFFFFF ;
+    font-weight: bold ;
+    padding:0.5rem ;
+    border-radius:1rem ;
+}
+#filterBtns {
+    display:flex ;
+    flex-wrap:wrap ;
+    flex-grow: 1 ;
+    justify-content:center ;
+    grid-gap: 0.5rem ;
+}
+button{
+    border-radius:1rem ;
+    height:2rem;
+    width:7rem;
+    color: #E25822;
+    background:#FFFFFF ;
+    font-size:0.75rem ;
+    font-weight:bold ;
+}
+#products{
+    display:flex ;
+    flex-wrap:wrap ;
+    justify-content:space-evenly ;
+}
+.product{
+    display:flex ;
+}
+div img{
+    height:10rem ;
+    width:10rem ;
+    object-fit:contain ;
+    order:1;
+}
+/* الصور قبل ما تظهر */
+ .product  img {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* الصور بعد ما تبان */
+.product img.show {
+  opacity: 1;
+  transform: translateY(0);
+}
